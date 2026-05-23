@@ -1,0 +1,41 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Data
+data/
+datasets/
+*.tar
+*.tar.gz
+*.zip
+
+# Checkpoints / models
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Outputs / generated samples
+outputs/
+runs/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
